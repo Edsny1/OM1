@@ -26,7 +26,7 @@ You will need the [`uv` package manager](https://docs.astral.sh/uv/getting-start
 ### Clone the Repo
 
 ```bash
-git clone https://github.com/openmind/OM1.git
+git clone https://github.com/OpenMind/OM1.git
 cd OM1
 git submodule update --init
 uv venv
@@ -34,7 +34,7 @@ uv venv
 
 ### Install Dependencies
 
-For MacOS  
+For macOS  
 ```bash
 brew install portaudio ffmpeg
 ```
